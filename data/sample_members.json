@@ -1,0 +1,146 @@
+[
+  {
+    "id": "member-001",
+    "exposure": 30301,
+    "signal": 0.665,
+    "urgency": 1
+  },
+  {
+    "id": "member-002",
+    "exposure": 19202,
+    "signal": 0.319,
+    "urgency": 9
+  },
+  {
+    "id": "member-003",
+    "exposure": 10435,
+    "signal": 0.301,
+    "urgency": 4
+  },
+  {
+    "id": "member-004",
+    "exposure": 56940,
+    "signal": 0.399,
+    "urgency": 5
+  },
+  {
+    "id": "member-005",
+    "exposure": 5884,
+    "signal": 0.749,
+    "urgency": 7
+  },
+  {
+    "id": "member-006",
+    "exposure": 78692,
+    "signal": 0.936,
+    "urgency": 4
+  },
+  {
+    "id": "member-007",
+    "exposure": 46405,
+    "signal": 0.582,
+    "urgency": 2
+  },
+  {
+    "id": "member-008",
+    "exposure": 56682,
+    "signal": 0.697,
+    "urgency": 7
+  },
+  {
+    "id": "member-009",
+    "exposure": 66249,
+    "signal": 0.905,
+    "urgency": 2
+  },
+  {
+    "id": "member-010",
+    "exposure": 38470,
+    "signal": 0.422,
+    "urgency": 5
+  },
+  {
+    "id": "member-011",
+    "exposure": 33728,
+    "signal": 0.896,
+    "urgency": 1
+  },
+  {
+    "id": "member-012",
+    "exposure": 7508,
+    "signal": 0.242,
+    "urgency": 6
+  },
+  {
+    "id": "member-013",
+    "exposure": 27791,
+    "signal": 0.287,
+    "urgency": 1
+  },
+  {
+    "id": "member-014",
+    "exposure": 47096,
+    "signal": 0.44,
+    "urgency": 7
+  },
+  {
+    "id": "member-015",
+    "exposure": 1872,
+    "signal": 0.775,
+    "urgency": 4
+  },
+  {
+    "id": "member-016",
+    "exposure": 26792,
+    "signal": 0.584,
+    "urgency": 8
+  },
+  {
+    "id": "member-017",
+    "exposure": 53967,
+    "signal": 0.409,
+    "urgency": 7
+  },
+  {
+    "id": "member-018",
+    "exposure": 58280,
+    "signal": 0.614,
+    "urgency": 1
+  },
+  {
+    "id": "member-019",
+    "exposure": 7190,
+    "signal": 0.173,
+    "urgency": 1
+  },
+  {
+    "id": "member-020",
+    "exposure": 83495,
+    "signal": 0.907,
+    "urgency": 1
+  },
+  {
+    "id": "member-021",
+    "exposure": 12942,
+    "signal": 0.334,
+    "urgency": 3
+  },
+  {
+    "id": "member-022",
+    "exposure": 62250,
+    "signal": 0.74,
+    "urgency": 1
+  },
+  {
+    "id": "member-023",
+    "exposure": 44859,
+    "signal": 0.478,
+    "urgency": 9
+  },
+  {
+    "id": "member-024",
+    "exposure": 26297,
+    "signal": 0.851,
+    "urgency": 9
+  }
+]
